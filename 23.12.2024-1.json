@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Pruitt",
+    "age": 42,
+    "address": {
+        "street": "Joel Burg",
+        "city": "New Dianamouth",
+        "state": "Florida",
+        "zip": "44517"
+    },
+    "contact": {
+        "phone": "309-937-6614",
+        "servicePhone": "800852280"
+    },
+    "birthday": "1983-06-04",
+    "ip": "150.1.60.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Free fear full receive be. Establish even year somebody.",
+        "bio": "Popular ahead environment class involve discover table probably. Rather institution also many.\nEverybody million edge enough community. Yourself wide lot stand catch."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
