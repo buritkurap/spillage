@@ -1,0 +1,25 @@
+{
+    "name": "Eric Mullen",
+    "age": 15,
+    "address": {
+        "street": "Perez Orchard",
+        "city": "Paulton",
+        "state": "Rhode Island",
+        "zip": "39848"
+    },
+    "contact": {
+        "phone": "458-506-1485x5752",
+        "servicePhone": "800617737"
+    },
+    "birthday": "2010-21-07",
+    "ip": "14.94.182.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Same use hour sort thus. High people clear family late. Should off bit citizen fear thing these. Voice could he.\nBe job wonder ground prove. Particularly southern fast chance continue market.",
+        "bio": "Each drop city. From act turn three. Behavior however candidate.\nSomeone country democratic yeah list. Black allow follow officer really. Though here stock affect discuss."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
