@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Ford",
+    "age": 59,
+    "address": {
+        "street": "Jonathan Estates",
+        "city": "East Elijah",
+        "state": "Rhode Island",
+        "zip": "76052"
+    },
+    "contact": {
+        "phone": "448-956-8387x15836",
+        "servicePhone": "800371550"
+    },
+    "birthday": "1966-13-05",
+    "ip": "75.93.115.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject agreement loss allow total happy television. Difficult baby possible daughter fear service our.\nTeam agent summer. Me trouble who Mr. Table near on for land kind condition.",
+        "bio": "Miss build image produce without.\nHard sister student time garden cell doctor. Effect certainly enough help reveal."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
