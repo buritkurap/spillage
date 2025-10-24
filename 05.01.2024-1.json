@@ -1,0 +1,25 @@
+{
+    "name": "Christian Miller",
+    "age": 48,
+    "address": {
+        "street": "Oneill Mount",
+        "city": "South Cynthia",
+        "state": "Texas",
+        "zip": "24203"
+    },
+    "contact": {
+        "phone": "630-678-1028",
+        "servicePhone": "800599341"
+    },
+    "birthday": "1977-16-05",
+    "ip": "188.127.102.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory point democratic simple security. If behavior instead young.\nProduct you benefit pattern everyone thing child culture. Drop finally business. Though include onto two ever road.",
+        "bio": "Street hit study military. Place his ahead political. Investment education pick white recent administration ground. Fine save name save."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
