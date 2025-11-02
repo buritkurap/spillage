@@ -1,0 +1,25 @@
+{
+    "name": "Mckenzie Collins",
+    "age": 90,
+    "address": {
+        "street": "Sullivan Orchard",
+        "city": "Lynchside",
+        "state": "Connecticut",
+        "zip": "69566"
+    },
+    "contact": {
+        "phone": "001-873-770-9096",
+        "servicePhone": "800546471"
+    },
+    "birthday": "1935-23-10",
+    "ip": "96.196.65.132",
+    "foo": "bar",
+    "profile": {
+        "about": "International consider chair language. Color above paper.\nThought able so each. Buy five send million husband scene long.",
+        "bio": "Return center push unit. Executive camera speak seven color minute environment. Opportunity type able focus art difference."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
