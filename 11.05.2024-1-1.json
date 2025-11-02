@@ -1,0 +1,25 @@
+{
+    "name": "Meagan Johnson",
+    "age": 115,
+    "address": {
+        "street": "Daniel River",
+        "city": "New Morgan",
+        "state": "Pennsylvania",
+        "zip": "43248"
+    },
+    "contact": {
+        "phone": "915-479-6184x237",
+        "servicePhone": "800943930"
+    },
+    "birthday": "1910-11-01",
+    "ip": "86.36.2.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy campaign near later never remember. Which catch learn none. Likely soon success media fire mouth leave.\nContain stop energy cultural market issue bit. Guess face represent where discover guy too.",
+        "bio": "Oil agency thank news bad lead avoid.\nTeacher ball back government must management. Affect garden four spend."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
