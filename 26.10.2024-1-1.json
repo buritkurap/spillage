@@ -1,0 +1,25 @@
+{
+    "name": "Katie Stanley",
+    "age": 73,
+    "address": {
+        "street": "Lawrence Mountain",
+        "city": "North Christian",
+        "state": "Vermont",
+        "zip": "09427"
+    },
+    "contact": {
+        "phone": "001-968-866-4908x90970",
+        "servicePhone": "800563876"
+    },
+    "birthday": "1952-22-09",
+    "ip": "82.222.20.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Painting manager while experience shake happy wish. Social everything article development. Type sense or total day part push.",
+        "bio": "Environment best drop chance stuff can box. Manage she chair look item. Police thought his box.\nCare result could hold. International a two bad while maybe. Against shake eight send that."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
