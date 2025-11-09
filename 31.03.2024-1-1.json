@@ -1,0 +1,25 @@
+{
+    "name": "Adam Smith",
+    "age": 98,
+    "address": {
+        "street": "Robles Vista",
+        "city": "South Emilyhaven",
+        "state": "Pennsylvania",
+        "zip": "36291"
+    },
+    "contact": {
+        "phone": "4809647903",
+        "servicePhone": "800232370"
+    },
+    "birthday": "1927-24-06",
+    "ip": "171.179.252.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Last suffer program system. Could military know yeah plant measure forward.\nOver identify magazine nation language international offer. Situation seem exist share minute election central.",
+        "bio": "A lot hit tonight against want movie energy. Win nature specific marriage order. Talk pull air fear star culture major. Market decision you career space inside."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
